@@ -8,3 +8,23 @@ The directory "future_net" stores the source codes of this project.
 The directory "test" stores the instance of problem.It can be used to check the answer of this project.
 ## bin
 The directory "bin" stores the executable file of this project.The way to execute it will be shown later. 
+# How to compile
+It is important to download the SDK from the [codecrafe](http://codecraft.huawei.com/).
+Then decompress this .zip file and get the directory "SDK-gcc".
+$ cd SDK-gcc
+Read the "readme.txt" to be familar with the SDK.
+Copy the source unit to the "SDK-gcc" directory.
+$ cp ~/lzuhwcc/future_net ./
+Fix your "Makefile" in the "build" directory.
+$ cd build/
+$ nano Makefile
+Copy the lib file to the "lib" directory.
+$ cd ../
+$ cp lib/64/lib_io.o lib/
+或者
+$ cp lib/32/lib_io.o lib/
+compile the project
+$ cd build/
+$ sudo make
+# How to run
+see the "readme.txt" in SDK
