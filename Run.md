@@ -21,7 +21,7 @@ Fix your "Makefile" in the "build" directory.
 Copy the lib file to the "lib" directory.  
 `$ cd ../`  
 `$ cp lib/64/lib_io.a lib/`  
-或者  
+or    
 `$ cp lib/32/lib_io.a lib/`  
 compile the project  
 `$ cd build/`  
