@@ -18,6 +18,7 @@ Copy the source unit to the "SDK-gcc" directory.
 Fix your "Makefile" in the "build" directory.  
 `$ cd build/`  
 `$ nano Makefile`  
+`change the path of CMAKE_SOURCE_DIR and CMAKE_BINARY_DIR`  
 Copy the lib file to the "lib" directory.  
 `$ cd ../`  
 `$ cp lib/64/lib_io.a lib/`  
