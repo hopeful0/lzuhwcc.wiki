@@ -9,7 +9,7 @@ The directory "test" stores the instance of problem.It can be used to check the 
 ## bin
 The directory "bin" stores the executable file of this project.The way to execute it will be shown later. 
 # How to compile
-It is important to download the SDK from the [codecrafe](http://codecraft.huawei.com/).  
+It is essential to download the SDK from the [codecrafe](http://codecraft.huawei.com/).  
 Then decompress this .zip file and get the directory "SDK-gcc".  
 `$ cd SDK-gcc`  
 Read the "readme.txt" to be familar with the SDK.  
