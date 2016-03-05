@@ -1,7 +1,7 @@
 # How about the structure
 This project include 4 units.
 ## git
-Files in this unit will be create and edit automatic by the git(README except).
+Files in this unit will be create and edit automatic by the git([README.md](https://github.com/hopeful0/lzuhwcc/blob/master/README.md) except).
 ## source
 The directory "future_net" stores the source codes of this project.
 ## test
