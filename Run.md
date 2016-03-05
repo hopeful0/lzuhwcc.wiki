@@ -20,9 +20,9 @@ Fix your "Makefile" in the "build" directory.
 `$ nano Makefile`  
 Copy the lib file to the "lib" directory.  
 `$ cd ../`  
-`$ cp lib/64/lib_io.o lib/`  
+`$ cp lib/64/lib_io.a lib/`  
 或者  
-`$ cp lib/32/lib_io.o lib/`  
+`$ cp lib/32/lib_io.a lib/`  
 compile the project  
 `$ cd build/`  
 `$ sudo make`  
